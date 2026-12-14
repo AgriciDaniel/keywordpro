@@ -24,8 +24,7 @@ confirm their bytes match the checked-in generator.
 ## Service names
 
 DataForSEO names and marks belong to their respective owner. Keyword Pro uses
-the name only to describe compatibility with the service. The project is not
-affiliated with or endorsed by DataForSEO.
+the name only to describe compatibility with the service.
 
 ## Installed package licenses
 
