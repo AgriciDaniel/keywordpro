@@ -152,9 +152,6 @@ Live research calls spend money from the connected DataForSEO account. The
 available report sources and estimate vary by country and language. The offline
 verification commands do not call a provider and do not spend money.
 
-Keyword Pro is an independent project and is not affiliated with or endorsed
-by DataForSEO.
-
 ## Community
 
 - [AI Marketing Hub, free community](https://www.skool.com/ai-marketing-hub)
