@@ -4,6 +4,16 @@
   <img src="public/images/logo-keyword-pro.svg" alt="Keyword Pro" width="88" height="88">
 </p>
 
+<!-- partner:dataforseo start -->
+<p align="center">
+  <a href="https://l.dataforseo.com/4wk8EMo"><picture>
+    <source media="(max-width: 540px)" srcset=".github/partner/dataforseo-card-phone.svg" />
+    <img src=".github/partner/dataforseo-card.svg" width="1200" alt="DataForSEO, official SEO data partner, paid partnership. Live SERP and keyword data for Keyword Pro. Pay as you go. Get API key." />
+  </picture></a><br />
+  <sub>Paid partnership with DataForSEO</sub>
+</p>
+<!-- partner:dataforseo end -->
+
 Keyword Pro is a standalone, local keyword research console. It combines a
 guided keyword report with an advanced endpoint explorer, saved research
 sessions, charts, and exports.
@@ -144,7 +154,7 @@ security review.
 
 ## Credentials and cost
 
-DataForSEO credentials can be entered under Settings, Connections or supplied
+[DataForSEO](https://l.dataforseo.com/4wk8EMo) credentials (paid partnership) can be entered under Settings, Connections or supplied
 through `.env`. Saved values are encrypted with AES-256-GCM and are never sent
 back to the browser in plaintext.
 
